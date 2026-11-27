@@ -1,0 +1,12 @@
+{
+  "central_slope": {
+    "prefix": "central_slope",
+    "body": "central_slope(${1:ys}, ${2:index}, ${3:spacing})",
+    "description": "Central Slope \u00b7 Estimate a centered finite-difference slope at an interior sample of uniformly spaced data. Invalid positions or spacing return zero."
+  },
+  "Import central_slope": {
+    "prefix": "use_central_slope",
+    "body": "use vendor::central_slope::central_slope;",
+    "description": "Import the installed Central Slope module"
+  }
+}
