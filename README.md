@@ -6,6 +6,9 @@ Estimate a centered finite-difference slope at an interior sample of uniformly s
 
 Scientific and numerical methods · library · 0.1.1
 
+<!-- blyx-repository-traffic -->
+[![GitHub views, clones, stars and forks for blyx-central-slope](https://raw.githubusercontent.com/Rahulchaube1/blyxxxx/refs/heads/codex/github-traffic/cards/blyx-central-slope.svg)](https://github.com/Rahulchaube1/blyxxxx/blob/codex/github-traffic/README.md#blyx-central-slope)
+
 ## Function
 
 ```blyx
